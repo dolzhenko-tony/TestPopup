@@ -352,10 +352,10 @@
 /* Begin XCRemoteSwiftPackageReference section */
 		349839E5303D751E00E92671 /* XCRemoteSwiftPackageReference "LNPopupController" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/LeoNatan/LNPopupController";
+			repositoryURL = "https://github.com/dolzhenko-tony/LNPopupController";
 			requirement = {
-				kind = exactVersion;
-				version = 4.5.8;
+				branch = "fix/popup-content-initial-frame";
+				kind = branch;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

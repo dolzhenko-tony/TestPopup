@@ -1,13 +1,13 @@
 {
-  "originHash" : "740dc97f4e297f5d6798ea417af1ae85eeb8a3364f57fcce8427ce5a820fb115",
+  "originHash" : "bdc0337222d824a4408d4bbaaf01a6f3e6295a80f30b6c34cb91bb85d32abaf2",
   "pins" : [
     {
       "identity" : "lnpopupcontroller",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/LeoNatan/LNPopupController",
+      "location" : "https://github.com/dolzhenko-tony/LNPopupController",
       "state" : {
-        "revision" : "d8f3d48971a869c275b39cc97e833db9e399dedd",
-        "version" : "4.5.8"
+        "branch" : "fix/popup-content-initial-frame",
+        "revision" : "ad9ef4db71ea122f494ae487002a8cc0c62c7159"
       }
     },
     {
