@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		349839E7303D751E00E92671 /* LNPopupController-Static in Frameworks */ = {isa = PBXBuildFile; productRef = 349839E6303D751E00E92671 /* LNPopupController-Static */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		349825D1303D74AF00E92671 /* TestPopup.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestPopup.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				349839E7303D751E00E92671 /* LNPopupController-Static in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = TestPopup;
 			packageProductDependencies = (
+				349839E6303D751E00E92671 /* LNPopupController-Static */,
 			);
 			productName = TestPopup;
 			productReference = 349825D1303D74AF00E92671 /* TestPopup.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = 349825C8303D74AF00E92671;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				349839E5303D751E00E92671 /* XCRemoteSwiftPackageReference "LNPopupController" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 349825D2303D74AF00E92671 /* Products */;
 			projectDirPath = "";
@@ -149,7 +158,6 @@
 				INFOPLIST_FILE = TestPopup/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -180,7 +188,6 @@
 				INFOPLIST_FILE = TestPopup/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -341,6 +348,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		349839E5303D751E00E92671 /* XCRemoteSwiftPackageReference "LNPopupController" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/LeoNatan/LNPopupController";
+			requirement = {
+				kind = exactVersion;
+				version = 4.5.8;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		349839E6303D751E00E92671 /* LNPopupController-Static */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 349839E5303D751E00E92671 /* XCRemoteSwiftPackageReference "LNPopupController" */;
+			productName = "LNPopupController-Static";
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 349825C9303D74AF00E92671 /* Project object */;
 }

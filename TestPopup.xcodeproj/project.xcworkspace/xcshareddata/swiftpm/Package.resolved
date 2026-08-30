@@ -1,0 +1,24 @@
+{
+  "originHash" : "740dc97f4e297f5d6798ea417af1ae85eeb8a3364f57fcce8427ce5a820fb115",
+  "pins" : [
+    {
+      "identity" : "lnpopupcontroller",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/LeoNatan/LNPopupController",
+      "state" : {
+        "revision" : "d8f3d48971a869c275b39cc97e833db9e399dedd",
+        "version" : "4.5.8"
+      }
+    },
+    {
+      "identity" : "lnsystemmarqueelabel",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/LeoNatan/LNSystemMarqueeLabel",
+      "state" : {
+        "revision" : "a87c80c36e8cc84f05a691da33c838a8e93015f6",
+        "version" : "0.1.2"
+      }
+    }
+  ],
+  "version" : 3
+}

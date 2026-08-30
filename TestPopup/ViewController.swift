@@ -2,18 +2,33 @@
 //  ViewController.swift
 //  TestPopup
 //
-//  Created by Anton Dolzhenko on 25.08.2026.
-//
 
 import UIKit
+import LNPopupController
 
-class ViewController: UIViewController {
+final class TestPopupViewController: UIViewController {
 
   override func viewDidLoad() {
     super.viewDidLoad()
-    // Do any additional setup after loading the view.
+    view.backgroundColor = .red
   }
-
 
 }
 
+class ViewController: UIViewController {
+
+  @IBAction func buttonTouchUpInside(_ sender: Any) {
+
+    let popup = TestPopupViewController()
+
+    guard let container = tabBarController else { return }
+
+    print("\(rootSource) container=\(type(of: container)) contentView.superview=\(container.popupContentView.superview.map { String(describing: type(of: $0)) } ?? "nil") state=\(container.popupPresentationState.rawValue) tabs=\(container.viewControllers?.count ?? -1)")
+
+    container.popupContentView.allowsContentTransition = false
+    container.presentPopupBar(with: popup, openPopup: true) {
+      print("\(rootSource) completion state=\(container.popupPresentationState.rawValue)")
+    }
+  }
+  
+}
